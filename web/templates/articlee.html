@@ -1,0 +1,94 @@
+ {% extends 'webmastr.html' %} 
+  {% block start%}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+    .view-box {
+      background-color: #fff0f5;
+      padding: 1.5rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .view-img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+
+
+    h2 {
+      color: var(--deep-rose);
+      margin-top: 2rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+
+
+>
+<div class="container my-5" id="articale">
+  <div class="row">
+  
+    <div class="col-md-4">
+      <div class="view-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILC9IaP-DfNeVSqUUPgN5-v-9jpNZL3EwezpEAA0KBYuq2uZb0vKl94U5cKXwyts3lzc&usqp=CAU" alt="Pastel Nail Art" class="view-img">
+      </div>
+    </div>
+
+ 
+    <div class="col-md-8 d-flex align-items-center">
+      <div>
+        <h2 class="mb-3">Pastel Dreams Nail Art</h2>
+        <p>This soft pastel-toned design gives your nails a gentle, dreamy finish. With a mix of lavender, mint green, baby blue, and blush pink, it’s the perfect everyday look for those who love calm and classy aesthetics.</p>
+
+        <p>
+          Inspired by spring blossoms and cotton candy skies, this style is ideal for casual brunches, vacations, or simply uplifting your mood. Subtle, yet stunning — Pastel Dreams is all about balance and beauty.
+        </p>
+
+        <h2>What Makes Pastel Nail Art Special?</h2>
+        <p>
+          Pastel nail designs are a staple in modern fashion. Their soft hues match almost any outfit and season. Whether it’s a single-tone or a multi-shade ombré effect, pastel nails always look fresh and fashionable.
+        </p>
+
+        <div style="text-align: justify;">
+          <h2>Perfect Pairings for Pastel Nails</h2>
+          <ul>
+            <li><strong>Floral Prints:</strong> Pair with floral dresses for a perfect springtime vibe.</li>
+            <li><strong>Minimal Jewelry:</strong> Rings and bracelets help draw focus to your nail art.</li>
+            <li><strong>Matte Topcoat:</strong> Give it a silky, high-end look.</li>
+            <li><strong>Nude Base Blend:</strong> Add a natural gradient effect with nude tones.</li>
+            <li><strong>Pastel Accessories:</strong> Match with your bag, shoes, or scarf for a full look.</li>
+          </ul>
+
+          <h2>Show Off Your Style</h2>
+          <p>
+            Don’t just follow trends — set them. Whether you love delicate tones or want to make a soft statement, our Pastel Dreams design is your go-to choice.
+          </p>
+
+          <p>Visit <strong>Nail Art Studio</strong> and let your nails speak pastel elegance. Soft, stylish, and totally you!</p>
+
+          <a href="{% url 'contact' %}" class="btn btn-danger mt-3">Book This Look</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+{% endblock %}
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
+</html>

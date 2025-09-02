@@ -1,0 +1,1 @@
+web : gunicorn nails_web:wsgi

@@ -1,0 +1,42 @@
+{% extends 'master.html' %}
+{% block start%}
+<form class="main-content ">
+  <h1 style="text-align: center; margin-top: 2px; color: rgb(7, 87, 87);">Article</h1>
+
+  <a href="/manage/artical/create" class="btn btn-outline-primary mt-4 mx-auto">Add Data</a>
+  <table class="table table-bordered border-black  table-hover text-center" style="color: rgb(7, 87, 87);">
+
+    <tr>
+      <th>No</th>
+      <th>Category</th>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Status</th>
+      <th>image</th>
+      <th>action</th>
+    </tr>
+    {% for arts in art %}
+    <tr>
+      <td>{{forloop.counter}}</td>
+      <td>{{arts.artCat.CtmName}}</td>
+      <td>{{arts.artTitle}}</td>
+      <td>{{arts.artDesc}}</td>
+      <td>{{arts.artStatus}}</td>
+      <td>
+        <img src="/media/{{arts.artImg}}" width="100" alt="">
+      </td>
+      <td>
+         <a href="/manage/artList/delete/{{arts.id}}" class="btn btn-outline-danger">Delete</a>
+            <a href="/manage/article_edit/{{arts.id}}" class="btn btn-outline-primary ">edit</a>
+      </td>
+    </tr>
+    {% endfor %}
+    
+
+
+  </table>
+
+</form>
+</div>
+
+{% endblock%}

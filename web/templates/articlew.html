@@ -1,0 +1,79 @@
+{% extends 'webmastr.html' %} 
+{% block start %}
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+  integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+
+  :root {
+    --primary-bg: #fff0f5;
+    --heading-color: #d63384; /* a deep rose pink */
+  }
+
+  .view-box {
+    background-color: var(--primary-bg);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .view-img {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  h2 {
+    color: var(--heading-color);
+    margin-top: 2rem;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+  }
+</style>
+
+</style>
+</head>
+<body>
+
+<div class="container my-5" id="articale">
+  <div class="row">
+ 
+    <div class="col-md-4">
+      <div class="view-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07YpvrTfZlX2wUI_FgZv3aDEOGQJxzYThIw&s" alt="Galaxy Glam Nail Art" class="view-img">
+      </div>
+    </div>
+
+
+    <div class="col-md-8 d-flex align-items-center">
+      <div>
+        <h2 class="mb-3">Galaxy Glam Nail Art</h2>
+        <p>Take your nails to another universe with Galaxy Glam! This design blends deep blues, purples, and glittering silvers to mimic the mesmerizing beauty of outer space. Add sparkly stars or crescent moons for extra cosmic charm.</p>
+
+        <p>
+          Ideal for night outs, music festivals, or just when you feel like showing off your inner space queen. Galaxy nails are bold, magical, and always eye-catching.
+        </p>
+
+        <h2>How to Achieve the Galaxy Look</h2>
+        <ul>
+          <li><strong>Base:</strong> Start with a deep navy or black base coat.</li>
+          <li><strong>Sponge Technique:</strong> Dab on purples, pinks, and whites for a nebula effect.</li>
+          <li><strong>Stars:</strong> Use a dotting tool or toothpick to create tiny stars and sparkles.</li>
+          <li><strong>Glitter Topcoat:</strong> Seal everything with a glittery topcoat to shine like the stars.</li>
+        </ul>
+
+        <h2>Style Tip</h2>
+        <p>Pair with metallic rings and dark outfits for a full celestial vibe. It’s edgy, dreamy, and totally unique.</p>
+
+        <a href="{% url 'contact' %}" class="btn btn-danger mt-3">Book This Cosmic Look</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+  crossorigin="anonymous"></script>
+</body>
+</html>

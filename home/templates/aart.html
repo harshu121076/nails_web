@@ -1,0 +1,82 @@
+
+    {% extends 'master.html' %} 
+    {% load static %}
+    {% block start%}
+    <main class="main-content  ">
+      <h1 style="text-align: center; margin-top: 2px; color: rgb(7, 87, 87); text-shadow: none;">MY  AAD DATA</h1>
+       <div class="form  container">
+    <form class="name  form row shadow p-4  " method="post" enctype="multipart/form-data">
+       {% csrf_token %}
+       <div class="now form-group mb-3" >
+        
+          
+ <div class=" mt-4 n" >
+  <label for="fruitSelect" class="form-label" >Choose a fruit:</label>
+  <select class="form-select" id="fruitSelect" name="artCat">
+    <option selected>Open this Recipi</option>
+    {% for i in records %}
+    <option value="{{i.id}}">{{i.CtmName}}</option>
+    {% endfor %}
+  </select>
+</div>
+        
+
+         <div>
+          <label for="" style=" color: rgb(7, 87, 87);" class="mt-2">Title</label>
+          <input type="text" class="form-control "name="artTitle" >
+        </div>
+         
+       <div class="mb-3">
+      <label for="description" class="form-label">Description</label>
+      <textarea class="form-control" id="content" name="artDesc"    rows="4" placeholder="Enter a detailed description..."></textarea>
+    </div>
+
+     <div class=""> 
+          <label for="" style=" color: rgb(7, 87, 87);">Image</label>
+          <input type="file" class="form-control mt-2"  name="artImg">
+        </div>
+
+        <div class="name form-group mt-3" ></div>
+        <label for="">Status :</label>
+             <br>
+             
+        <div class="form-check form-check-inline   mt-2">
+            <input type="radio" name="Status"  class="form-check-input">
+            <label for="" class="form-check-label">On</label>
+        </div>
+        <div class="form-check form-check-inline mt-2">
+            <input type="radio"  name="Status"  class="form-check-input">
+            <label for="" class="form-check-label">Off</label>
+        </div>
+
+  
+
+  
+         
+             
+       
+
+       </div>
+       
+        <div class="text-end">
+        <button type="submit"  class="btn btn-outline-primary mt-4 px-4">sumbit Data </button>
+         <a href="" class="btn btn-outline-danger mt-4 px-4 w-25">Dlete </a>
+        </div>
+
+    </form>
+       
+    </div>
+        <script src="{% static 'ckeditor/ckeditor-init.js'%}"></script>
+        <script src="{% static 'ckeditor/ckeditor/ckeditor.js'%}"></script>
+<script>
+     CKEDITOR.replace('content');
+</script>
+    
+</div>
+    </main>
+
+ 
+ 
+ 
+ 
+{% endblock%}

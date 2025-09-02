@@ -1,0 +1,40 @@
+{% extends 'master.html' %} 
+    {% block start%}
+
+
+    <main class="main-content ">
+      <h1 style="text-align: center; margin-top: 2px; color: rgb(7, 87, 87);"> Category</h1>
+     <div class="table table-responsive">
+      <a href="{% url 'data_view' %}" class="btn btn-outline-primary w-25">add more</a>
+        <table class="table table-bordered border-black  table-hover text-center">
+          
+            <tr>
+                <th>Name</th>
+                <th>Slug</th>
+               <th>Statum</th>
+                <th>seq no</th>
+                
+            </tr>
+
+            {% for cat in queryest %}
+              <tr>
+                  <td>{{ cat.CtmName }}</td>
+                  <td>{{ cat.CtmSlug}}</td>
+                  <td>{{ cat.CtmStatum}}</td>
+                  <td>{{ cat.CtmSeqno}}</td>
+                
+                 <td>
+                <a href="/manage/delete-deta/{{cat.id}}/" class="btn btn-outline-danger">Delete</a>
+                <a href="/manage/edit/{{cat.id}}" class="btn btn-outline-primary ">edit</a>
+            </td>
+                 </tr>
+            {% endfor %}
+           
+
+        </table>
+     </div>
+     <div class="text-end">
+     
+  </div>
+</main></div>
+ {% endblock%}

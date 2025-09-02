@@ -1,0 +1,100 @@
+ {% extends 'webmastr.html' %} 
+  {% block start%}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+    .view-box {
+      background-color: #fff0f5;
+      padding: 1.5rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .view-img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+
+
+    h2 {
+      color: var(--deep-rose);
+      margin-top: 2rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+  <div class="container my-5" id="articale">
+    <div class="row">
+    
+      <div class="col-md-4">
+        <div class="view-box">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShRS_gkHlstcftBFbQubMUnSw4kCN8Gdfdfg&s" alt="Beautiful Nail Design" class="view-img">
+        </div>
+      </div>
+
+      
+      <div class="col-md-8 d-flex align-items-center">
+        <div>
+          <h2 class="mb-3">Elegant Nail Art</h2>
+          <p>This stunning pink nail design blends glitter and gloss to create a trendy and classy look.
+            Perfect for weddings, parties, or just a day of glam! Get your nails styled today by our expert artists.</p>
+
+          <p>
+            Nail art is a creative way to decorate, enhance, and beautify the nails. It has grown into a popular beauty
+            trend across the world, combining fashion, personality, and artistic expression through intricate and
+            colorful designs on fingernails and toenails.
+          </p>
+
+          <h2>Why is Nail Art Popular?</h2>
+          <p>
+            Nail art is more than just a beauty treatment — it's a form of self-expression. Whether it’s elegant
+            minimalism or bold glitter glam, your nail style can showcase your mood, outfit, or personality. With social
+            media influencing beauty trends, nail art has become a visual signature.
+          </p>
+           <div style="text-align: justify;">
+
+          <h2>Popular Types of Nail Art</h2>
+          <ul>
+            <li><strong>Classic French Tips:</strong> Simple, elegant white tips that never go out of style.</li>
+            <li><strong>Gel & Acrylic Art:</strong> Durable and glossy, perfect for long-lasting looks.</li>
+            <li><strong>3D Nail Art:</strong> Includes gems, flowers, or charms built on top of the nail.</li>
+            <li><strong>Matte Finish:</strong> Smooth and non-shiny look with a modern edge.</li>
+            <li><strong>Seasonal Themes:</strong> Think Valentine hearts, Diwali sparkle, or Christmas snowflakes!</li>
+          </ul>
+
+          <h2>Nail Art Reflects You</h2>
+          <p>
+            From elegant minimalism to bold statements, nail art helps you express who you are. It adds confidence,
+            completes your look, and makes your hands stand out beautifully.
+          </p>
+
+          <p>Ready to make your nails your canvas? Visit <strong>Nail Art Studio</strong> today and let our artists create
+            the perfect design for you!</p>
+
+          <a href="{% url 'contact' %}" class="btn btn-danger mt-3">Book Your Look</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+{% endblock %}
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
+</html>

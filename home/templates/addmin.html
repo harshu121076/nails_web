@@ -1,0 +1,59 @@
+{% extends 'master.html' %} 
+    {% block start%}
+    <form class="main-content action="class="col-6 mx-auto card p-3 shadow-lg " method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      <h1 style="text-align: center; margin-top: 2px; color: rgb(7, 87, 87); text-shadow: none;">MY Category</h1>
+       <div class="form  container">
+    <div class="name  form row shadow p-4  ">
+       <div class="now form-group mb-3">
+        <div>
+          <label for="" style=" color: rgb(7, 87, 87);">Name</label>
+          <input type="text" class="form-control"name="CtmName">
+        </div>
+        <div>
+          <label for="" style=" color: rgb(7, 87, 87);">Slug</label>
+          <input type="text" class="form-control"name="CtmSlug">
+        </div>
+
+          <!-- <div>
+          <label for="" style=" color: rgb(7, 87, 87);">Stuats</label>
+          <input type="text" class="form-control"name="CtmStatus">
+        </div> -->
+        <div>
+          <label for="" style=" color: rgb(7, 87, 87);">seq no</label>
+          <input type="text" class="form-control"name="CtmSeqno">
+        </div>
+        <!-- <div class="name form-group mt-3" ></div>
+        <label for="">Status :</label> -->
+             <br>
+             
+        <div class="form-check form-check-inline   mt-2">
+            <input type="radio" name="CtmStatum"  class="form-check-input">
+            <label for="" class="form-check-label">On</label>
+        </div>
+        <div class="form-check form-check-inline mt-2">
+            <input type="radio"  name="CtmStatum"  class="form-check-input">
+            <label for="" class="form-check-label">Off</label>
+        </div>
+
+       </div>
+       
+        <div class="text-end">
+         <button type="submit"class="btn btn-outline-primary mt-4 px-4">sumbit Data </button>
+         <button type="{% url 'Category_view' %}" class="btn btn-outline-danger mt-4 px-4 w-25">celer </button>
+        </div>
+
+    </div>
+       
+    </div>
+      
+    
+</div>
+    </main>
+  </div>
+</form>
+
+ 
+{% endblock%}
+ 
+ 

@@ -1,0 +1,181 @@
+{% extends 'webmastr.html' %}
+{% block start %}
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+<style>
+  .about-section {
+    padding: 80px 20px;
+    background-color: #fff;
+  }
+
+  .about-title {
+    color: #e74173;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .about-text {
+    font-size: 18px;
+    color: #444;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+  }
+
+  .highlight {
+    color: #e75480;
+    font-weight: 600;
+  }
+
+  .feature-box {
+    background: #fff0f6;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    height: 100%;
+  }
+
+  .feature-icon {
+    font-size: 30px;
+    color: #e75480;
+    margin-bottom: 10px;
+  }
+
+  .team-card {
+    border: none;
+    background: #fef3f8;
+    border-radius: 15px;
+    padding: 15px;
+  }
+
+  .gallery-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  section a {
+  color: #e74173;
+  text-decoration: none;
+}
+section a:hover {
+  text-decoration: underline;
+}
+
+</style>
+
+
+<section class="about-section text-center">
+  <div class="container">
+    <h2 class="about-title">About Nail Art</h2>
+    <p class="about-text text-start mt-4">
+      Welcome to <span class="highlight">Nail Art</span>, where creativity meets beauty. Our studio is dedicated to providing stunning nail designs that allow you to express your unique style.
+      From classic manicures to bold and artistic nail art, we use only the finest products and modern techniques.
+      At <span class="highlight">Nail Art</span>, it’s more than just nails – it’s self-expression through color, design, and care.
+    </p>
+
+    <div class="about-text text-start mt-4">
+      <p>
+        At <strong> <span class="highlight">Nail Art Studio</span></strong>, we believe your nails are a canvas for creativity.
+        Our salon is dedicated to providing stunning, high-quality nail services in a relaxing environment.
+      </p>
+      <p>
+        From intricate hand-painted designs to flawless gel finishes, our certified nail technicians
+        ensure your experience is safe, stylish, and tailored to your personality.
+      </p>
+      <p>
+        Whether you’re prepping for a party, your wedding, or just a self-care day, our goal is to
+        help you look and feel fabulous with elegant, custom nail art.
+      </p>
+      <p>
+        💖 100% vegan & cruelty-free products <br/>
+        ✨ Hygiene-first approach <br/>
+        💅 Personalized styling consultation
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h3 class="text-center text-dark mb-4"><strong><span class="highlight">Why Choose Nail Art Studio?</span></strong></h3>
+    <div class="row text-center">
+      <div class="col-md-4">
+        <div class="feature-box shadow-sm">
+          <div class="feature-icon">💅</div>
+          <h5><strong>Custom Designs</strong></h5>
+          <p>Tailor-made nail art that matches your personality and vibe.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box shadow-sm">
+          <div class="feature-icon">🧴</div>
+          <h5><strong>Safe & Hygienic</strong></h5>
+          <p>Strict hygiene practices with sterilized tools and clean setup.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box shadow-sm">
+          <div class="feature-icon">🌿</div>
+          <h5><strong>Vegan Products</strong></h5>
+          <p>We only use cruelty-free, skin-safe and vegan-friendly materials.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <h3 class="text-center text-dark mb-4"><strong><span class="highlight">Meet Our Artists</span></strong></h3>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 col-sm-6">
+        <div class="card team-card text-center p-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTC1F5sbqm38JGv2fouC2ks2HUev2an-vjiWf10JdevAaXWzM3qCA-pYmSDbRgLrdG3gM&usqp=CAU" class="rounded-circle mx-auto mb-3" width="100" height="100" alt="Artist 1">
+          <h5>Priya Sharma</h5>
+          <p>Senior Nail Artist</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="card team-card text-center p-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSvqORNaZTn0X2X7nhQofNp_XEMgTsmf04Aw&s" class="rounded-circle mx-auto mb-3" width="100" height="100" alt="Artist 2">
+          <h5>Anjali Patel</h5>
+          <p>Gel & Extension Specialist</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-light">
+  
+
+
+<section class="py-5 text-center">
+  <div class="container">
+    <h3 class="text-dark mb-4">📲 Follow Us</h3>
+    <p class="mb-2">
+      <strong>Instagram:</strong> <a href="https://instagram.com/nailartstudio" target="_blank">@nailartstudio</a>
+    </p>
+    <p class="mb-2">
+      <strong>Facebook:</strong> <a href="https://facebook.com" target="_blank">Nail Art Studio</a>
+    </p>
+    <p class="mb-2">
+      <strong>Email:</strong> <a href="mailto:contact@nailartstudio.com">contact@nailartstudio.com</a>
+    </p>
+    <p>
+      <strong>Phone:</strong> <a href="tel:+91XXXXXXXXXX">+91 8896745632</a>
+    </p>
+  </div>
+</section>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+{% endblock %}

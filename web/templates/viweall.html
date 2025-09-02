@@ -1,0 +1,128 @@
+ {% extends 'webmastr.html' %} 
+  {% block start%}
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+
+    .gallery-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+  
+
+    .gallery-img {
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 100%;
+      height: auto;
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+.btn-pink-outline {
+  color: #C2185B;
+  border: 2px solid #C2185B;
+  background-color: transparent;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-pink-outline:hover {
+  background-color: #C2185B;
+  color: white;
+}
+
+
+  </style>
+  
+  <Section class="allery-section">
+  <h1 class="text-center mt-5" style="color: deeppink;"> Nails By Category </h1>
+<ul class="mt-5 nav nav-tabs d-flex align-items-center  justify-content-center" style="background-color: rgb(224, 58, 147);" id="myTab" role="tablist">
+  {% for cat in queryest %}
+    <li class="nav-item" role="presentation">
+      <button class="p-2 nav-link {% if forloop.first %}active{% endif %}" style="color: black;"
+      id="{{ cat.CtmName }}-tab"
+      data-bs-toggle="tab"
+      data-bs-target="#{{ cat.CtmName }}"
+      type="button"
+      role="tab"
+      aria-controls="{{ cat.CtmName }}"
+      aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
+    {{ cat.CtmName }}
+  </button>
+    </li>
+    {% endfor %}
+</ul>
+
+
+ <div class="container mb-5 p-5 shadow">
+   <div class="tab-content mt-4 mb-4 "id="myTabContent">
+    {% for cat in queryest %}
+     <div class="tab-pane fade {% if forloop.first %} show active {% endif %}"
+             id="{{ cat.CtmName }}"
+             role="tabpanel"
+             aria-labelledby="{{ cat.CtmName }}-tab">
+
+             <div class="row g-4">
+              {% for q in dynemic %}
+                 {% if q.artCat.CtmName == cat.CtmName %}
+                 <div class="col-md-4">
+                  <div class="" >
+                    <b class="" style=" color: #d63384;">{{ q.artCat.CtmName }}</b>
+                    <img src="{{ q.artImg.url }} "alt="Image" class="gallery-img">
+                    <div class="card-body">
+                     <p class="card-text" style=" color: #f7057e;"><strong>{{q.artTitle}}.$</strong></p>
+                    <p style=" color: #cf1170;">{{q.artDesc}}</p>
+
+                      <div class="d-flex justify-content-between">
+                        <h5 class="card-title" style=" color: #d63384;">{{ q.CtmName }}</h5>
+                             
+                        <a href="/prodect/{{q.id}}" class="btn btn-pink-outline">Look✨</a>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                 </div>
+               {% endif %}
+               {% endfor %}
+             </div>
+
+     </div>
+    {% endfor %}
+   </div>
+
+ </div>
+</Section>
+<section class="gallery-section d-none">
+    <div class="container">
+         <div class="row g-4">
+          {% for q in  dynemic %}
+          
+        <div class="col-md-4 col-sm-6">
+            <b>{{q.artCat.CtmName}}</b>
+          <img src="{{q.artImg.url}}"
+               class="gallery-img" alt="Nail Design 3">
+               <div class="card-img-top" alt="Image 1"> 
+                <p class="card-text"><strong>{{q.artTitle}}.$</strong></p>
+                <p>{{q.artDesc}}</p>
+
+
+
+                  
+               </div>
+        </div>
+    {% endfor %}
+    
+      </div>
+    </div>
+  </section>
+  
+{% endblock %}

@@ -1,0 +1,79 @@
+<!-- templates/services.html -->
+{% extends 'webmastr.html' %}
+{% block start %}
+<style>
+  .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--deep-rose);
+    margin: 3rem 0 2rem;
+  }
+
+  .services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 0 2rem 4rem;
+  }
+
+  .service-card {
+    background-color: #fff8fa;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    transition: transform 0.3s;
+    text-align: center;
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .service-card h3 {
+    color: var(--deep-rose);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.2rem;
+  }
+
+  .service-card p {
+    color: #555;
+    font-size: 1rem;
+  }
+</style>
+
+<section class="services" id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Gel & Acrylic Nails</h3>
+      <p>Long-lasting, flawless finishes that elevate your look.</p>
+    </div>
+    <div class="service-card">
+      <h3>Custom Nail Art</h3>
+      <p>From cute to creative — we paint your vibe on your nails.</p>
+    </div>
+    <div class="service-card">
+      <h3>Nail Extensions</h3>
+      <p>Boost your length and confidence with premium quality tips.</p>
+    </div>
+    <div class="service-card">
+      <h3>Bridal & Events</h3>
+      <p>Special occasion? Let your nails match the moment.</p>
+    </div>
+    <div class="service-card">
+      <h3>Nail Spa & Care</h3>
+      <p>Relax with nourishing nail spa treatments including cuticle care, buffing, massage, and hydration.</p>
+    </div>
+    <div class="service-card">
+      <h3>Chrome & 3D Nails</h3>
+      <p>Shiny chrome finishes or bold 3D nail art with stones, studs, and decals that stand out.</p>
+    </div>
+    <div class="service-card">
+      <h3>Seasonal Specials</h3>
+      <p>Exclusive nail collections for festivals and holidays. Always fabulous!</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

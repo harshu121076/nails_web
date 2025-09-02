@@ -1,0 +1,47 @@
+{% extends 'master.html' %} 
+    {% block start%}
+
+    
+
+
+
+        
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <div class="container">
+        <h1 class="text-center mt-3">Edit data</h1>
+             <div class="form row shadow p-4 mx-auto">
+                
+    <input type="hidden" name="id" value="{{data.id}}">
+
+    <label>Choose a category:</label>
+    <select class="form-select" name="Cat" id="Cat">
+        <option value="">--select category--</option>
+    {% for i in records %}
+     <option value="{{i.id}}"{% if i.id == data.artCat.id %}selected{% endif %}>{{i.CtmName}}</option>
+    {% endfor %}
+    </select>
+
+    <label>Title</label>
+    <input type="text" class="form-control" name="artTitle" value="{{ data.artTitle }}">
+
+    <label>Description</label>
+    <textarea class="form-control" name="artDesc">{{ data.artDesc }}</textarea>
+
+    <label>Image</label>
+    <input type="file" class="form-control" name="artImg">
+
+    <label>Status</label><br>
+     <div class="d-flex status-group">
+              <select name="status" id="">
+                <option value="True" {% if data.artStatus %} selected {% endif %}>True</option>
+                <option value="False" {% if data.artStatus %} selected {% endif %}>False</option>
+              </select>
+             </div>
+
+    <button type="submit" class="btn btn-primary mt-3">Update</button>
+    
+             </div> 
+        </div>
+</form>
+ {% endblock%}

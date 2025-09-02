@@ -1,0 +1,234 @@
+ {% extends 'webmastr.html' %} 
+  {% block start%}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      color: var(--deep-rose);
+      margin-bottom: 3rem;
+    }
+
+    .about p {
+      text-align: center;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+    }
+    .about h2{
+        color: #e75480;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .services-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .service-card {
+      background-color: #fff8fa;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card h3 {
+      color: var(--deep-rose);
+      margin-bottom: 1rem;
+    }
+
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    input,
+    textarea {
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: var(--deep-rose);
+      color: white;
+      border: none;
+      padding: 1rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #a14b77;
+    }
+
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+        
+      }
+
+      .logo {
+        font-size: 1.5rem;
+      }
+
+      nav {
+        font-size: 0.9rem;
+      }
+    }
+
+      .gallery-title {
+      font-size: 40px;
+      font-weight: bold;
+      color: #e75480;
+      margin-bottom: 40px;
+    }
+
+    .gallery-img {
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 100%;
+      height: auto;
+    }
+
+    .gallery-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    .btn-pink-outline {
+  color: #d63384;
+  border: 2px solid #d63384;
+  background-color: transparent;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;              
+  transition: 0.3s ease;
+}
+
+.btn-pink-outline:hover {
+  background-color: #d63384;
+  color: #fff;
+}
+
+  </style>
+</head>
+
+<body>
+  <section class="hero mt-4">
+ 
+    <h1>Welcome to Nail Art</h1>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title ">About Us💅</h2>
+    <div class="about-text text-start">
+  <p>
+    At <strong>Nail Art Studio</strong>, we craft stunning nail designs that bring out your personality and style.  
+    Whether you're looking for <em>minimal chic</em> or <em>full glam</em>, our artists create nail perfection.  
+  </p>
+  <p>
+    With high-quality products, the latest trends, and a touch of creativity, we make sure every set of nails 
+    is as unique as you are. From everyday elegance to party-ready glam, your nails will always make a statement.  
+  </p>
+  <p>
+    Sit back, relax, and let us transform your nails into a canvas of beauty ✨.
+  </p>
+  </div>
+</section>
+  </section>
+
+   <section class="gallery-section" id="Category">
+  <div class="container">
+    <h2 class="gallery-title text-center mb-5">Category</h2>
+    
+
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-6">
+        <a href="{% url 'articale' %}">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShRS_gkHlstcftBFbQubMUnSw4kCN8Gdfdfg&s"
+            class="gallery-img" alt="Nail Design 1">
+        </a>
+        <div class="card-img-top mt-3">
+          <h6><strong>1400.$</strong></h6>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <a href="{% url 'articlee' %}">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILC9IaP-DfNeVSqUUPgN5-v-9jpNZL3EwezpEAA0KBYuq2uZb0vKl94U5cKXwyts3lzc&usqp=CAU"
+            class="gallery-img" alt="Nail Design 2">
+        </a>
+        <div class="card-img-top mt-3">
+          <h6><strong>1200.$</strong></h6>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <a href="{% url 'articlew' %}">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07YpvrTfZlX2wUI_FgZv3aDEOGQJxzYThIw&s"
+            class="gallery-img" alt="Nail Design 3">
+        </a>
+        <div class="card-img-top mt-3">
+          <h6><strong>1600.$</strong></h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+  <a href="{% url 'viweall' %}" class="btn-pink-outline">View All</a>
+</div>
+
+  </div>
+</section>
+
+  </section>
+{% endblock %}
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
